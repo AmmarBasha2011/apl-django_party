@@ -1,0 +1,20 @@
+{
+  "name": "django_party",
+  "package": "django-party",
+  "version": "1.0.0",
+  "title": "مكتبة django_party — مكتبة party للغة APL للغة APL",
+  "description": "مكتبة party للغة APL. كلمات عربية للغة APL تلف حزمة party.",
+  "entry": "django_party_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-party"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_party"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_party"
+}
