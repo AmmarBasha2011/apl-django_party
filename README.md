@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة django_party للغة APL
 
 مكتبة party للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `party`.
